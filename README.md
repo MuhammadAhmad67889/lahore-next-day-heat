@@ -5,6 +5,8 @@ against the dumbest honest baseline: tomorrow equals today.
 
 This is not an official weather forecast and not a health alert.
 
+Live: https://lahore-next-day-heat.vercel.app
+
 ## What I checked first
 
 Snapshot: 2,180 daily rows, 1 Jan 2021 to 20 Dec 2026, no missing days.
