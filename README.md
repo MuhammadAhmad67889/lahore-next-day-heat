@@ -40,14 +40,17 @@ must show the persistence number beside the model number, every time.
 ## Run it
 
 ```
-python3 heat.py
+python3 heat.py     # backtest numbers
+python3 web.py      # web page on http://127.0.0.1:8000
 python3 -m unittest
 ```
 
 Zero dependencies, Python standard library only.
 
-## Next
+## Web page
 
-Web page in the same pattern as the earlier projects: tomorrow's
-estimate beside persistence, snapshot age, backtest explorer by month
-and heatwave days, method and limits on the page.
+`web.py` serves the estimate beside persistence, the snapshot age
+(labelled stale rather than presented as live), the last 14 snapshot
+days, the yearly backtest with heatwave days, 2026 errors by month,
+and the method and limits. `/health` and `/api/forecast` return JSON.
+`api/index.py` and `vercel.json` are the Vercel entry point.
